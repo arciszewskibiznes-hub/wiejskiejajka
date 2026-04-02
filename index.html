@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jajka Wiejskie Poznań - Prawdziwe Swojskie Jajka od Gospodarza | 516 368 331</title>
+    <meta name="description" content="Świeże jajka wiejskie z wolnego wybiegu w Poznaniu. Bez ferm, bez chemii - tylko naturalny smak jak u babci. Detal i hurt. Zamów: 516 368 331">
+    <meta name="keywords" content="jajka wiejskie Poznań, swojskie jajka Poznań, jajka od gospodarza Poznań, sprzedaż jaj hurt Poznań, naturalne jajka">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'caveat': ['Caveat', 'cursive'],
+                        'nunito': ['Nunito', 'sans-serif'],
+                    },
+                    colors: {
+                        'countryside': {
+                            50: '#fdf8f3',
+                            100: '#f9f1e3',
+                            200: '#f2e3c1',
+                            300: '#e8d19b',
+                            400: '#dbb86f',
+                            500: '#d4a854',
+                            600: '#c59443',
+                            700: '#a47c39',
+                            800: '#856535',
+                            900: '#6d532d'
+                        },
+                        'nature': {
+                            50: '#f0f9f0',
+                            100: '#dcf2dc',
+                            200: '#bce5bc',
+                            300: '#8fd58f',
+                            400: '#5bbf5b',
+                            500: '#3aa33a',
+                            600: '#2d8f2d',
+                            700: '#267326',
+                            800: '#225c22',
+                            900: '#1d4c1d'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .farm-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f2e3c1' fill-opacity='0.1'%3E%3Cpath d='m36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .wooden-texture {
+            background: linear-gradient(145deg, #d4a854 0%, #a47c39 100%);
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .egg-bounce {
+            animation: egg-bounce 2s infinite ease-in-out;
+        }
+        
+        @keyframes egg-bounce {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .hover-lift {
+            transition: all 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .chicken-walk {
+            animation: chicken-walk 3s infinite linear;
+        }
+        
+        @keyframes chicken-walk {
+            0% { transform: translateX(-20px); }
+            100% { transform: translateX(20px); }
+        }
+        
+        .farm-card {
+            background: linear-gradient(145deg, #fdf8f3 0%, #f9f1e3 100%);
+            border: 2px solid #e8d19b;
+            border-radius: 20px;
+        }
+        
+        .sticky-phone {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            animation: pulse-green 2s infinite;
+        }
+        
+        @keyframes pulse-green {
+            0%, 100% { 
+                box-shadow: 0 0 20px rgba(58, 163, 58, 0.5);
+                transform: scale(1);
+            }
+            50% { 
+                box-shadow: 0 0 30px rgba(58, 163, 58, 0.8);
+                transform: scale(1.05);
+            }
+        }
+        
+        .handwritten {
+            font-family: 'Caveat', cursive;
+        }
+    </style>
+</head>
+
+<body class="bg-countryside-50 text-gray-800 font-nunito">
+    
+    <!-- Top Bar -->
+    <div class="bg-nature-600 text-white py-2 text-center">
+        <div class="container mx-auto px-4">
+            <p class="font-medium">
+                <i class="fas fa-phone-alt mr-2"></i>
+                Świeże jajka prosto z gospodarstwa! Zadzwoń: <a href="tel:516368331" class="font-bold hover:underline">516 368 331</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white/90 backdrop-blur-sm sticky top-0 z-50 border-b-2 border-countryside-200">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex items-center">
+                    <div class="text-4xl mr-3 egg-bounce">🥚</div>
+                    <div>
+                        <h1 class="handwritten text-3xl font-bold text-nature-700">Jajka Wiejskie</h1>
+                        <p class="text-sm text-countryside-600">Poznań i okolice</p>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#oferta" class="hover:text-nature-600 transition-colors font-medium">Oferta</a>
+                    <a href="#biznes" class="hover:text-nature-600 transition-colors font-medium">Dla biznesu</a>
+                    <a href="#kontakt" class="hover:text-nature-600 transition-colors font-medium">Kontakt</a>
+                    <a href="tel:516368331" class="wooden-texture text-white px-6 py-3 rounded-full font-bold hover:shadow-lg transition-all">
+                        <i class="fas fa-phone mr-2"></i>Zadzwoń
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 overflow-hidden farm-pattern">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-flex items-center bg-nature-100 text-nature-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                        <i class="fas fa-leaf mr-2"></i>
+                        100% wiejskie jajka
+                    </div>
+                    
+                    <h1 class="handwritten text-5xl md:text-6xl font-bold text-nature-800 mb-6 leading-tight">
+                        Prawdziwe jajka wiejskie prosto z gospodarstwa
+                    </h1>
+                    
+                    <p class="text-xl md:text-2xl text-gray-600 mb-4 font-medium">
+                        Bez ferm. Bez chemii. Tylko naturalna jakość i smak jak dawniej.
+                    </p>
+                    
+                    <p class="text-lg text-gray-600 mb-8">
+                        Kury z wolnego wybiegu, naturalne żywienie, codziennie świeże jajka
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                        <a href="tel:516368331" class="wooden-texture text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-lg transition-all inline-flex items-center justify-center">
+                            <i class="fas fa-shopping-basket mr-3"></i>Zamów teraz
+                        </a>
+                        <a href="#biznes" class="bg-white border-2 border-countryside-300 text-countryside-700 px-8 py-4 rounded-full text-lg font-bold hover:bg-countryside-50 transition-all inline-flex items-center justify-center">
+                            <i class="fas fa-store mr-3"></i>Sprawdź ofertę hurtową
+                        </a>
+                    </div>
+                    
+                    <div class="bg-white/70 p-6 rounded-2xl border-2 border-countryside-200">
+                        <p class="text-center">
+                            <span class="text-countryside-700 font-bold text-lg">📍 Poznań i okolice</span><br>
+                            <span class="text-gray-600">Zamówienia telefoniczne • Dostawa możliwa</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="farm-card p-8 text-center hover-lift">
+                        <div class="text-8xl mb-6">🐔</div>
+                        <h3 class="handwritten text-3xl font-bold text-nature-700 mb-4">Codziennie świeże</h3>
+                        <p class="text-gray-600 text-lg mb-6">
+                            Nasze kury żyją na wolnym wybiegu, dlatego jajka są tak smaczne jak za dawnych czasów
+                        </p>
+                        <div class="flex justify-center items-center space-x-4">
+                            <div class="text-2xl">🥚</div>
+                            <div class="text-2xl">🌾</div>
+                            <div class="text-2xl">🏡</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Our Eggs -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="handwritten text-4xl md:text-5xl font-bold mb-4 text-nature-800">
+                    Dlaczego nasze jajka są wyjątkowe?
+                </h2>
+                <p class="text-xl text-gray-600">Różnica, którą poczujesz już przy pierwszym jajku na patelni</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="farm-card p-8 text-center hover-lift">
+                    <div class="text-5xl mb-4">🐓</div>
+                    <h3 class="font-bold text-xl mb-4 text-nature-700">Kury z wolnego wybiegu</h3>
+                    <p class="text-gray-600">Nasze kury biegają po łące, dziobią trawę i żyją naturalnie - nie w klatkach</p>
+                </div>
+                
+                <div class="farm-card p-8 text-center hover-lift">
+                    <div class="text-5xl mb-4">🚫</div>
+                    <h3 class="font-bold text-xl mb-4 text-nature-700">Brak produkcji fermowej</h3>
+                    <p class="text-gray-600">Małe gospodarstwo rodzinne - każda kura ma imię i dobre warunki życia</p>
+                </div>
+                
+                <div class="farm-card p-8 text-center hover-lift">
+                    <div class="text-5xl mb-4">🌾</div>
+                    <h3 class="font-bold text-xl mb-4 text-nature-700">Naturalne żywienie</h3>
+                    <p class="text-gray-600">Zboże, trawa, robaki - bez antybiotyków i sztucznych dodatków</p>
+                </div>
+                
+                <div class="farm-card p-8 text-center hover-lift">
+                    <div class="text-5xl mb-4">☀️</div>
+                    <h3 class="font-bold text-xl mb-4 text-nature-700">Świeżość każdego dnia</h3>
+                    <p class="text-gray-600">Jajka zbierane codziennie rano - trafiają do Ciebie maksymalnie świeże</p>
+                </div>
+                
+                <div class="farm-card p-8 text-center hover-lift">
+                    <div class="text-5xl mb-4">👵</div>
+                    <h3 class="font-bold text-xl mb-4 text-nature-700">Smak jak u babci</h3>
+                    <p class="text-gray-600">Intensywny kolor żółtka, bogaty smak - tak jak pamiętasz z dzieciństwa</p>
+                </div>
+                
+                <div class="farm-card p-8 text-center hover-lift">
+                    <div class="text-5xl mb-4">❤️</div>
+                    <h3 class="font-bold text-xl mb-4 text-nature-700">Z sercem i pasją</h3>
+                    <p class="text-gray-600">Rodzinne gospodarstwo prowadzone z miłością do zwierząt i natury</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section id="oferta" class="py-20 bg-countryside-50 farm-pattern">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="handwritten text-4xl md:text-5xl font-bold mb-4 text-nature-800">
+                    Nasza oferta
+                </h2>
+                <p class="text-xl text-gray-600">Świeże jajka w ilościach dopasowanych do Twoich potrzeb</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Retail -->
+                <div class="farm-card p-10 text-center hover-lift">
+                    <div class="text-6xl mb-6">🥚</div>
+                    <h3 class="handwritten text-3xl font-bold mb-4 text-nature-700">Sprzedaż detaliczna</h3>
+                    
+                    <div class="bg-white p-6 rounded-2xl border-2 border-countryside-300 mb-6">
+                        <div class="text-countryside-700 text-4xl font-bold mb-2">26 zł</div>
+                        <div class="text-lg font-medium text-gray-600">Paletka 30 jaj</div>
+                        <div class="text-sm text-gray-500 mt-2">Codziennie świeże z gospodarstwa</div>
+                    </div>
+                    
+                    <ul class="text-left text-gray-600 mb-8 space-y-2">
+                        <li><i class="fas fa-check text-nature-600 mr-3"></i>Jajka z wolnego wybiegu</li>
+                        <li><i class="fas fa-check text-nature-600 mr-3"></i>Pakowane w biodegradowalne opakowania</li>
+                        <li><i class="fas fa-check text-nature-600 mr-3"></i>Możliwość odbioru lub dostawy</li>
+                    </ul>
+                    
+                    <a href="tel:516368331" class="wooden-texture text-white px-8 py-4 rounded-full font-bold hover:shadow-lg transition-all inline-block w-full">
+                        <i class="fas fa-phone mr-2"></i>Zamów teraz
+                    </a>
+                </div>
+                
+                <!-- Wholesale -->
+                <div class="farm-card p-10 text-center hover-lift relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-nature-600 text-white px-4 py-2 rounded-full text-sm font-bold">
+                            Najlepsze ceny
+                        </span>
+                    </div>
+                    
+                    <div class="text-6xl mb-6">📦</div>
+                    <h3 class="handwritten text-3xl font-bold mb-4 text-nature-700">Sprzedaż hurtowa</h3>
+                    
+                    <div class="bg-white p-6 rounded-2xl border-2 border-countryside-300 mb-6">
+                        <div class="text-countryside-700 text-2xl font-bold mb-2">Specjalne ceny</div>
+                        <div class="text-lg font-medium text-gray-600">przy większych zamówieniach</div>
+                        <div class="text-sm text-gray-500 mt-2">Atrakcyjne rabaty dla stałych klientów</div>
+                    </div>
+                    
+                    <ul class="text-left text-gray-600 mb-8 space-y-2">
+                        <li><i class="fas fa-check text-nature-600 mr-3"></i>Restauracje i gastro</li>
+                        <li><i class="fas fa-check text-nature-600 mr-3"></i>Sklepy spożywcze</li>
+                        <li><i class="fas fa-check text-nature-600 mr-3"></i>Piekarnie i cukiernie</li>
+                        <li><i class="fas fa-check text-nature-600 mr-3"></i>Regularne dostawy</li>
+                    </ul>
+                    
+                    <a href="tel:516368331" class="wooden-texture text-white px-8 py-4 rounded-full font-bold hover:shadow-lg transition-all inline-block w-full">
+                        <i class="fas fa-calculator mr-2"></i>Zapytaj o hurt
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- B2B Section -->
+    <section id="biznes" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="handwritten text-4xl md:text-5xl font-bold mb-6 text-nature-800">
+                        Stałe dostawy dla Twojego biznesu
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Współpracujemy z restauracjami, sklepami, piekarniami i firmami cateringowymi 
+                        w Poznaniu, zapewniając regularną dostawę najwyższej jakości jaj wiejskich.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="text-center p-4 bg-countryside-50 rounded-xl">
+                            <div class="text-3xl mb-2">🍽️</div>
+                            <h4 class="font-bold text-nature-700">Restauracje</h4>
+                        </div>
+                        <div class="text-center p-4 bg-countryside-50 rounded-xl">
+                            <div class="text-3xl mb-2">🏪</div>
+                            <h4 class="font-bold text-nature-700">Sklepy spożywcze</h4>
+                        </div>
+                        <div class="text-center p-4 bg-countryside-50 rounded-xl">
+                            <div class="text-3xl mb-2">🥐</div>
+                            <h4 class="font-bold text-nature-700">Piekarnie</h4>
+                        </div>
+                        <div class="text-center p-4 bg-countryside-50 rounded-xl">
+                            <div class="text-3xl mb-2">🎂</div>
+                            <h4 class="font-bold text-nature-700">Catering</h4>
+                        </div>
+                    </div>
+                    
+                    <a href="tel:516368331" class="wooden-texture text-white px-8 py-4 rounded-full text-xl font-bold hover:shadow-lg transition-all inline-block">
+                        <i class="fas fa-handshake mr-3"></i>Rozpocznij współpracę
+                    </a>
+                </div>
+                
+                <div class="farm-card p-8">
+                    <h3 class="handwritten text-2xl font-bold mb-6 text-nature-700 text-center">
+                        Korzyści dla Twojej firmy:
+                    </h3>
+                    <ul class="space-y-4 text-gray-600">
+                        <li class="flex items-start">
+                            <i class="fas fa-truck text-nature-600 mr-3 mt-1"></i>
+                            <span><strong>Regularne dostawy</strong> - ustalisz harmonogram dopasowany do Twoich potrzeb</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-percent text-nature-600 mr-3 mt-1"></i>
+                            <span><strong>Atrakcyjne ceny hurtowe</strong> - większa ilość = lepszy rabat</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-certificate text-nature-600 mr-3 mt-1"></i>
+                            <span><strong>Gwarancja jakości</strong> - zawsze świeże, naturalne jajka</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-leaf text-nature-600 mr-3 mt-1"></i>
+                            <span><strong>Historia produktu</strong> - możesz pochwalić się, że używasz wiejskich jaj</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone text-nature-600 mr-3 mt-1"></i>
+                            <span><strong>Bezpośredni kontakt</strong> - bez pośredników, szybka komunikacja</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Local SEO & Delivery -->
+    <section class="py-20 bg-countryside-100 farm-pattern">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="handwritten text-4xl md:text-5xl font-bold mb-4 text-nature-800">
+                    Obsługujemy Poznań i okolice
+                </h2>
+                <p class="text-xl text-gray-600">Dowozimy świeże jajka wiejskie na teren całego Poznania</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl border-2 border-countryside-300 text-center hover-lift">
+                    <div class="text-3xl mb-3">📍</div>
+                    <h4 class="font-bold text-nature-700 mb-2">Poznań Centrum</h4>
+                    <p class="text-gray-600 text-sm">Stare Miasto, Wilda, Jeżyce</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-2xl border-2 border-countryside-300 text-center hover-lift">
+                    <div class="text-3xl mb-3">🚚</div>
+                    <h4 class="font-bold text-nature-700 mb-2">Dostawa</h4>
+                    <p class="text-gray-600 text-sm">Szybka dostawa na terenie miasta</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-2xl border-2 border-countryside-300 text-center hover-lift">
+                    <div class="text-3xl mb-3">⏰</div>
+                    <h4 class="font-bold text-nature-700 mb-2">Terminowość</h4>
+                    <p class="text-gray-600 text-sm">Punktualnie o umówionej porze</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-2xl border-2 border-countryside-300 text-center hover-lift">
+                    <div class="text-3xl mb-3">🏡</div>
+                    <h4 class="font-bold text-nature-700 mb-2">Okolice</h4>
+                    <p class="text-gray-600 text-sm">Tarnowo Podgórne, Suchy Las, Dopiewo</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <div class="farm-card p-8 inline-block">
+                    <h3 class="handwritten text-2xl font-bold text-nature-700 mb-4">
+                        Szukasz najlepszych jaj wiejskich w Poznaniu?
+                    </h3>
+                    <p class="text-gray-600 mb-6">
+                        Nasze swojskie jajka od gospodarza to gwarancja świeżości i naturalnego smaku. 
+                        Zamów już dziś i poczuj różnicę!
+                    </p>
+                    <a href="tel:516368331" class="wooden-texture text-white px-8 py-4 rounded-full font-bold hover:shadow-lg transition-all">
+                        <i class="fas fa-phone mr-2"></i>516 368 331
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="handwritten text-4xl md:text-5xl font-bold mb-4 text-nature-800">
+                    Co mówią nasi klienci
+                </h2>
+                <p class="text-xl text-gray-600">Opinie zadowolonych miłośników prawdziwych jaj wiejskich</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="farm-card p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-500 text-xl mr-2">★★★★★</div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "Wreszcie jajka, które smakują tak jak pamiętam z dzieciństwa u babci na wsi. 
+                        Żółtka są intensywnie pomarańczowe, a smak... no właśnie, SMAK jest!"
+                    </p>
+                    <div class="text-sm text-gray-500">
+                        <strong>Anna K.</strong> - Poznań, Wilda
+                    </div>
+                </div>
+                
+                <div class="farm-card p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-500 text-xl mr-2">★★★★★</div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "Kupuję tu jajka dla mojej restauracji już od 6 miesięcy. Goście zauważyli różnicę 
+                        w smaku jajecznicy. Jakość zawsze na najwyższym poziomie."
+                    </p>
+                    <div class="text-sm text-gray-500">
+                        <strong>Marek T.</strong> - Restauracja "U Marka"
+                    </div>
+                </div>
+                
+                <div class="farm-card p-8">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-500 text-xl mr-2">★★★★★</div>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">
+                        "Zamawiam regularnie co tydzień. Pan jest bardzo miły i punktualny. 
+                                                Jajka zawsze świeże, a cena bardzo uczciwa. Polecam każdemu!"
+                    </p>
+                    <div class="text-sm text-gray-500">
+                        <strong>Katarzyna L.</strong> - Poznań, Jeżyce
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="kontakt" class="py-20 bg-countryside-50 farm-pattern">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="handwritten text-4xl md:text-5xl font-bold mb-4 text-nature-800">
+                    Zamów swoje jajka już dziś
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Najprościej? Zadzwoń i zamów – szybko i bez komplikacji
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+                
+                <!-- CONTACT BOX -->
+                <div class="farm-card p-8 text-center">
+                    <div class="text-5xl mb-4">📞</div>
+                    <h3 class="font-bold text-2xl text-nature-700 mb-4">Kontakt telefoniczny</h3>
+                    
+                    <a href="tel:516368331" class="text-3xl font-bold text-countryside-700 hover:underline block mb-4">
+                        516 368 331
+                    </a>
+                    
+                    <p class="text-gray-600 mb-6">
+                        Zadzwoń i zamów jajka – odpowiadamy szybko i konkretnie
+                    </p>
+
+                    <a href="tel:516368331" class="wooden-texture text-white px-8 py-4 rounded-full font-bold hover:shadow-lg transition-all inline-block">
+                        Zamów teraz
+                    </a>
+                </div>
+
+                <!-- INFO BOX -->
+                <div class="farm-card p-8 text-center">
+                    <div class="text-5xl mb-4">🚚</div>
+                    <h3 class="font-bold text-2xl text-nature-700 mb-4">Dostawa / odbiór</h3>
+                    
+                    <p class="text-gray-600 mb-4">
+                        📍 Poznań i okolice  
+                    </p>
+                    
+                    <p class="text-gray-600 mb-6">
+                        Możliwa dostawa lub odbiór osobisty – ustalamy indywidualnie
+                    </p>
+
+                    <div class="text-nature-700 font-bold">
+                        Świeże jajka każdego dnia
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="py-16 bg-nature-600 text-white text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="handwritten text-4xl font-bold mb-4">
+                Spróbuj prawdziwych jaj wiejskich
+            </h2>
+            <p class="text-lg mb-6">
+                Raz spróbujesz – nie wrócisz do sklepowych
+            </p>
+            <a href="tel:516368331" class="bg-white text-nature-700 px-8 py-4 rounded-full font-bold hover:shadow-lg transition-all inline-block">
+                📞 516 368 331
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-countryside-900 text-white py-10">
+        <div class="container mx-auto px-4">
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                
+                <!-- LOGO -->
+                <div>
+                    <h3 class="handwritten text-3xl font-bold mb-4">Jajka Wiejskie</h3>
+                    <p class="text-countryside-200">
+                        Naturalne jajka od gospodarza. Bez ferm, bez chemii – tylko prawdziwy smak.
+                    </p>
+                </div>
+
+                <!-- NAV -->
+                <div>
+                    <h4 class="font-bold mb-4">Nawigacja</h4>
+                    <ul class="space-y-2 text-countryside-200">
+                        <li><a href="#oferta" class="hover:text-white">Oferta</a></li>
+                        <li><a href="#biznes" class="hover:text-white">Dla biznesu</a></li>
+                        <li><a href="#kontakt" class="hover:text-white">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <!-- SEO -->
+                <div>
+                    <h4 class="font-bold mb-4">Poznań i okolice</h4>
+                    <p class="text-countryside-200 text-sm">
+                        Jajka wiejskie Poznań • Swojskie jajka Poznań • Jajka od gospodarza Poznań • Hurt jaj Poznań
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="border-t border-countryside-700 pt-6 text-center text-countryside-300 text-sm">
+                © 2026 Jajka Wiejskie – Wszystkie prawa zastrzeżone
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- STICKY PHONE -->
+    <a href="tel:516368331" class="sticky-phone bg-nature-600 text-white p-5 rounded-full shadow-lg">
+        <i class="fas fa-phone text-2xl"></i>
+    </a>
+
+</body>
+</html>
